@@ -19,6 +19,11 @@ I am an **ECE (VLSI Specialization)** undergraduate at QIS College of Engineerin
 - **Fellowships & Leadership:** ISWDP Fellowship (Grade II), Google Student Ambassador, Deputy Head – Entrepreneurship Cell (E-Cell)
 - **Certifications & Internships:** Physical Design (ChipXpert), VLSI Design Internship (VIT-AP University), Verilog HDL (Maven Silicon), RTL-to-GDSII (eChipHub), Digital Electronics (NPTEL), NIELIT Internship, Semiconductor Roadshow (RTL-to-GDS & RISC-V Workflow)
 
+ #### 📚 Research & Publications
+- **"A Robust Current-Starved VCO Design for Advanced FinFET Technology: Design and Performance"** — Published at the *IRES Conference* (Transistor-level three-stage Current-Starved VCO in **18 nm FinFET** achieving **48.2 MHz** at **1.0 V** with **0.21 mW** average power in Cadence Virtuoso).
+- **"Read2Hear: Real-Time Braille Reader with FPGA"** — Published & Awarded *Winner* at the *IMCEST International Conference & Competition* (Reconfigurable FPGA-driven assistive hardware architecture for real-time Braille conversion).
+- **DL-BloodMatch (IEEE ICDDS 2025)** — Co-authored conference publication on deep neural network-based blood group identification using fingerprint features (*4th IEEE International Conference on Data, Decision and Systems*).
+
 📫 Connect With Me
 - **Email:** bhavya9133sri@gmail.com
 - **Location:** Andhra Pradesh, India
